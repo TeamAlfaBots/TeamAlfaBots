@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-label="AlfaBots — Build · Automate · Innovate">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="85%">
+      <stop offset="0%" stop-color="#181040"/>
+      <stop offset="50%" stop-color="#0B1026"/>
+      <stop offset="100%" stop-color="#04050E"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#22D3EE;#60A5FA;#A78BFA" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#60A5FA">
+        <animate attributeName="stop-color" values="#60A5FA;#A78BFA;#22D3EE;#60A5FA" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#60A5FA;#A78BFA;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="fadeTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04050E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#04050E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeBottom" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#04050E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#04050E" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="420" fill="url(#bg)"/>
+
+  <!-- ambient glow -->
+  <ellipse cx="700" cy="210" rx="440" ry="180" fill="#7C3AED" opacity="0.12">
+    <animate attributeName="opacity" values="0.08;0.16;0.08" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- grid -->
+  <g stroke="#7C3AED" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="70" x2="1400" y2="70"/>
+    <line x1="0" y1="140" x2="1400" y2="140"/>
+    <line x1="0" y1="210" x2="1400" y2="210"/>
+    <line x1="0" y1="280" x2="1400" y2="280"/>
+    <line x1="0" y1="350" x2="1400" y2="350"/>
+    <line x1="100" y1="0" x2="100" y2="420"/>
+    <line x1="300" y1="0" x2="300" y2="420"/>
+    <line x1="500" y1="0" x2="500" y2="420"/>
+    <line x1="700" y1="0" x2="700" y2="420"/>
+    <line x1="900" y1="0" x2="900" y2="420"/>
+    <line x1="1100" y1="0" x2="1100" y2="420"/>
+    <line x1="1300" y1="0" x2="1300" y2="420"/>
+  </g>
+
+  <!-- circuit traces -->
+  <g stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M0 60 H120 L180 120 H300"/>
+    <path d="M1400 360 H1240 L1180 300 H1060"/>
+    <path d="M60 0 V80 H140"/>
+    <path d="M1340 420 V330 H1240"/>
+    <path d="M0 300 H80 L140 240"/>
+    <path d="M1400 90 H1320 L1260 150 H1200"/>
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="300" cy="120" r="3"/>
+    <circle cx="1060" cy="300" r="3"/>
+    <circle cx="140" cy="80" r="3"/>
+    <circle cx="1240" cy="330" r="3"/>
+    <circle cx="140" cy="240" r="3"/>
+    <circle cx="1200" cy="150" r="3"/>
+  </g>
+
+  <!-- rotating rings -->
+  <g transform="translate(700,140)">
+    <circle r="92" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="74" fill="none" stroke="#22D3EE" stroke-width="1" stroke-dasharray="2 8" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- bolt -->
+  <g filter="url(#glow)">
+    <path d="M700 92 L660 176 L694 176 L676 258 L748 156 L712 156 L728 92 Z" fill="url(#bolt)">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- title -->
+  <text x="700" y="288" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="8" fill="url(#title)">ALFABOTS</text>
+
+  <!-- subtitle -->
+  <text x="700" y="328" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="10" fill="#E2E8F0">BUILD • AUTOMATE • INNOVATE</text>
+
+  <!-- tagline -->
+  <text x="700" y="364" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="3" fill="#94A3B8">Telegram Bots · APIs · Automation · Backend · Open Source</text>
+
+  <!-- particles -->
+  <g fill="#22D3EE">
+    <circle cx="180" cy="90" r="3">
+      <animate attributeName="cy" values="90;130;90" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1220" cy="120" r="2.5">
+      <animate attributeName="cy" values="120;80;120" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="330" r="2">
+      <animate attributeName="cy" values="330;290;330" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1150" cy="320" r="3">
+      <animate attributeName="cy" values="320;360;320" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="120" cy="180" r="2">
+      <animate attributeName="cy" values="180;230;180" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1280" cy="200" r="2">
+      <animate attributeName="cy" values="200;150;200" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g fill="#A78BFA">
+    <circle cx="620" cy="60" r="2">
+      <animate attributeName="cy" values="60;100;60" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="780" cy="50" r="2">
+      <animate attributeName="cy" values="50;90;50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- scanline -->
+  <rect x="0" y="0" width="1400" height="2" fill="url(#title)" opacity="0.22">
+    <animate attributeName="y" values="0;418;0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect width="1400" height="70" fill="url(#fadeTop)"/>
+  <rect y="350" width="1400" height="70" fill="url(#fadeBottom)"/>
+</svg>
